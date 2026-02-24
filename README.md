@@ -1,11 +1,3 @@
-Web Developer and Cybersecurity Practitioner driven by curiosity, precision, and a deep interest in how systems work at their core.
-
-I specialize in building modern, responsive web applications using JavaScript, React, and Tailwind CSS, while actively developing my expertise in cybersecurity, networking, and Linux.
-
-My approach to development is security-first — understanding not just how to build systems, but how to make them resilient.
-
-I am continuously learning, building, and refining my skills with the goal of becoming a highly skilled security-focused engineer.
-
 # 💫 About Me:
 Web Developer and Cybersecurity Practitioner driven by curiosity, precision, and a deep interest in how systems work at their core.<br><br>I specialize in building modern, responsive web applications using JavaScript, React, and Tailwind CSS, while actively developing my expertise in cybersecurity, networking, and Linux.<br><br>My approach to development is security-first — understanding not just how to build systems, but how to make them resilient.<br><br>I am continuously learning, building, and refining my skills with the goal of becoming a highly skilled security-focused engineer.
 
